@@ -35,3 +35,6 @@ func Variance(nums []float64) int {
 	return int(math.Round(sum / float64(len(nums))))
 }
 
+func StandardDeviation(nums []float64) int {
+	return int(math.Round(math.Sqrt(float64(Variance(nums)))))
+}
