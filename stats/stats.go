@@ -32,7 +32,7 @@ func Variance(nums []float64) int {
 		diff := n - avg
 		sum += diff * diff
 	}
-	return int(math.Round(sum / float64(len(nums))))
+	return int(math.Round(avg / float64(len(nums))))
 }
 
 func StandardDeviation(nums []float64) int {
